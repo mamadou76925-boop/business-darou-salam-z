@@ -1,0 +1,14 @@
+# Cloudflare Pages — en-têtes HTTP (facultatif, sans danger)
+# Le service worker doit toujours être revérifié, sinon une mise à jour du site peut tarder à arriver.
+/sw.js
+  Cache-Control: no-cache
+
+# Le code du site (HTML/JS/CSS) est revérifié à chaque visite : une mise à jour est visible tout de suite.
+/js/*
+  Cache-Control: no-cache
+/css/*
+  Cache-Control: no-cache
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

@@ -1,0 +1,7 @@
+{
+  "name": "tysha-migration",
+  "private": true,
+  "type": "module",
+  "description": "Script à usage unique pour importer products.json dans Supabase",
+  "dependencies": { "@supabase/supabase-js": "2.119.0" }
+}
