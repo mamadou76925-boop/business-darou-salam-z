@@ -235,6 +235,16 @@ function pageAccueil() {
       </div>
     </section>
 
+    <section class="bienvenue" aria-label="Bienvenue">
+      <div class="container bienvenue-inner">
+        <span class="bienvenue-ligne" aria-hidden="true"></span>
+        <p class="bienvenue-intro">Bienvenue chez</p>
+        <h2 class="bienvenue-nom">Darou Salam Business</h2>
+        <p class="bienvenue-devise">Innovation <i>•</i> Qualité <i>•</i> Confiance</p>
+        <span class="bienvenue-ligne" aria-hidden="true"></span>
+      </div>
+    </section>
+
     <section class="garanties" aria-label="Nos garanties">
       <div class="container garanties-inner">
         ${GARANTIES.map((g) => `<div class="garantie"><span class="garantie-icone">${ICO(g[0])}</span><div><strong>${g[1]}</strong><small>${g[2]}</small></div></div>`).join("")}
