@@ -24,15 +24,15 @@ const EMAIL_CONTACT = "";
 // Réseaux sociaux : renseigner l'adresse de la page pour rendre l'icône cliquable.
 // Tant que l'adresse est vide, l'icône est affichée mais n'est pas cliquable.
 const SOCIALS = [
-  { nom: "Facebook", url: "", icone: '<path d="M17 3h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/>' },
-  { nom: "Instagram", url: "", icone: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/>' },
-  { nom: "TikTok", url: "", icone: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.1 4.2 5 4.4"/>' },
+  { nom: "Facebook", url: "https://www.facebook.com/share/1E9uGHVyAa/?mibextid=wwXIfr", icone: '<path d="M17 3h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/>' },
+  { nom: "Instagram", url: "https://www.instagram.com/zora_fall_", icone: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/>' },
+  { nom: "TikTok", url: "https://www.tiktok.com/@darousalambusiness0", icone: '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.1 4.2 5 4.4"/>' },
   { nom: "YouTube", url: "", icone: '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/>' },
 ];
 // Numéro WhatsApp de la boutique, format international sans « + » ni espaces (ex. "221770000000").
 // Laisser vide tant que le numéro n'est pas renseigné : le bouton WhatsApp n'est alors pas affiché.
-const WHATSAPP_NUMERO = "221776714245";
-// Numéros pour recevoir les paiements mobiles (format affiché au client, ex. "77 671 42 45").
+const WHATSAPP_NUMERO = "221763962858";
+// Numéros pour recevoir les paiements mobiles (format affiché au client, ex. "76 396 28 58").
 // Laisser vide : le client est alors invité à vous écrire sur WhatsApp pour recevoir le numéro.
 const WAVE_NUMERO = "";
 const ORANGE_MONEY_NUMERO = "";
@@ -300,7 +300,7 @@ function pageAccueil() {
       <div class="adresse-bloc">
         <div class="adresse-carte"><strong>Adresse</strong>Mbacké, côté marché Mama Rama</div>
         <div class="adresse-carte"><strong>Gérante</strong>Zora Fall</div>
-        <div class="adresse-carte"><strong>Téléphone / WhatsApp</strong><a href="tel:+221776714245">+221 77 671 42 45</a></div>
+        <div class="adresse-carte"><strong>Téléphone / WhatsApp</strong><a href="tel:+221763962858">+221 76 396 28 58</a></div>
       </div>
     </section>
 `;
@@ -317,7 +317,7 @@ const PAGES_LEGALES = {
     <h3>Sur votre téléphone</h3>
     <p>Le site garde dans votre navigateur votre panier et vos produits favoris. Vous pouvez les effacer à tout moment en vidant les données du site dans votre navigateur.</p>
     <h3>Vos droits</h3>
-    <p>Vous pouvez nous demander de corriger ou de supprimer vos informations en nous écrivant sur WhatsApp ou au +221 77 671 42 45.</p>`],
+    <p>Vous pouvez nous demander de corriger ou de supprimer vos informations en nous écrivant sur WhatsApp ou au +221 76 396 28 58.</p>`],
   cgv: ["Conditions générales de vente", `
     <h3>Produits et prix</h3>
     <p>Les prix sont indiqués en francs CFA (FCFA). Les produits sont vendus dans la limite du stock disponible. Les photos sont données à titre indicatif.</p>
@@ -330,7 +330,7 @@ const PAGES_LEGALES = {
     <h3>Produit défectueux ou erreur</h3>
     <p>Si un produit est abîmé ou ne correspond pas à votre commande, contactez-nous rapidement après la livraison, avec une photo. Nous trouvons ensemble une solution : échange ou remboursement.</p>
     <h3>Contact</h3>
-    <p>WhatsApp ou téléphone : +221 77 671 42 45.</p>`],
+    <p>WhatsApp ou téléphone : +221 76 396 28 58.</p>`],
 };
 
 function pageLegale(cle) {
@@ -346,7 +346,7 @@ function pageAPropos() {
     <div class="apropos">
       <p>DAROU SALAM BUSINESS est une boutique installée à Mbacké, côté marché Mama Rama, gérée par Zora Fall. Nous vendons des téléphones portables, des accessoires, des coques, des parfums et bien d'autres articles.</p>
       <p>Les commandes sont livrées à Mbacké, Touba, Dakar et dans le reste du Sénégal. Le paiement et la livraison se règlent directement avec nous après votre commande.</p>
-      <p>Une question sur un produit ? Écrivez-nous sur WhatsApp ou appelez le +221 77 671 42 45.</p>
+      <p>Une question sur un produit ? Écrivez-nous sur WhatsApp ou appelez le +221 76 396 28 58.</p>
       <p><a class="btn" href="#/boutique">Voir la boutique</a></p>
     </div>`;
 }
