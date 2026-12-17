@@ -19,10 +19,10 @@
    ========================================================== */
 
 // Adresse de votre projet, ex. "https://abcdefghijklmnop.supabase.co"
-export const SUPABASE_URL = "https://oatkjouzluzqicklvfrm.supabase.co";
+export const SUPABASE_URL = "https://kdxwlwujvigkpujwshyx.supabase.co";
 
 // Clé publique « anon » (ou « publishable »), ex. "eyJhbGciOi…" ou "sb_publishable_…"
-export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9hdGtqb3V6bHV6cWlja2x2ZnJtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzUyMjAsImV4cCI6MjExMTQ1MTIyMH0.HIH2lZNUcTUFHQEiImXBAY7PVPFlKSZq52ivH3DoMvE";
+export const SUPABASE_ANON_KEY = "sb_publishable_BazvxXuh0wb20YsnaAW-GA_RiCFBMi7";
 
 // Nom du bucket Storage qui contient les photos des produits (créé par supabase/01_schema.sql)
 export const BUCKET_IMAGES = "product-images";
